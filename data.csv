@@ -1,0 +1,6 @@
+Name,Age,TestScore,City,Score_Squared,Age_Double,City_Length
+ALICE,25,88,NY,7744,50,2
+BOB,30,92,LA,8464,60,2
+CHARLIE,35,95,NY,9025,70,2
+DAVID,40,85,SF,7225,80,2
+EVE,45,79,LA,6241,90,2
